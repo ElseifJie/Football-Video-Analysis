@@ -1,0 +1,506 @@
+README.md
+  s_2e0bbd1c8e0d16::t_1983743f7b42da 112,139,142,148,150,162,168,172,176,190,212,223,233,243,247,256,262,267,271,276,289-318,325,327,348,358,362,404,409,413,416,423,426,436,439,446,449,452,455,458,475,479,489,508,512,514,556,576,583,591,596,609,612,642,725,734,750,754 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4e22f6cae815f2377a7f5a","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":112},{"Single":139},{"Single":142},{"Single":148},{"Single":150},{"Single":162},{"Single":168},{"Single":172},{"Single":176},{"Single":190},{"Single":212},{"Single":223},{"Single":233},{"Single":243},{"Single":247},{"Single":256},{"Single":262},{"Single":267},{"Single":271},{"Single":276},{"Range":[289,318]},{"Single":325},{"Single":327},{"Single":348},{"Single":358},{"Single":362},{"Single":404},{"Single":409},{"Single":413},{"Single":416},{"Single":423},{"Single":426},{"Single":436},{"Single":439},{"Single":446},{"Single":449},{"Single":452},{"Single":455},{"Single":458},{"Single":475},{"Single":479},{"Single":489},{"Single":508},{"Single":512},{"Single":514},{"Single":556},{"Single":576},{"Single":583},{"Single":591},{"Single":596},{"Single":609},{"Single":612},{"Single":642},{"Single":725},{"Single":734},{"Single":750},{"Single":754}]}]}
+  s_2e0bbd1c8e0d16::t_477db86f6b7b14 109-111
+  s_2e0bbd1c8e0d16::t_b401514e092d81 113-115,136-138
+  s_2e0bbd1c8e0d16::t_4a100a643acc4a 140-141
+  s_2e0bbd1c8e0d16::t_c26b172afade9e 143-147
+  s_2e0bbd1c8e0d16::t_aad295068a254c 149
+  s_2e0bbd1c8e0d16::t_58ec5b626c3362 151-153,159-161
+  s_2e0bbd1c8e0d16::t_b48b90ee91cfee 163-167
+  s_2e0bbd1c8e0d16::t_f1892e93424321 169-171
+  s_2e0bbd1c8e0d16::t_49722d8abc9dee 173-175
+  s_2e0bbd1c8e0d16::t_db4b6947e078c8 177-179,187-189
+  s_2e0bbd1c8e0d16::t_595bf2c80eebe4 191-193,209-211
+  s_2e0bbd1c8e0d16::t_1da41b906681cb 213-215,220-222
+  s_2e0bbd1c8e0d16::t_a68fc398d0f6cf 224-226,230-232
+  s_2e0bbd1c8e0d16::t_b5339c6e71ad5f 234-236,240-242
+  s_2e0bbd1c8e0d16::t_9efdfe9fb5300c 244-246
+  s_2e0bbd1c8e0d16::t_3ff4dc32e692a4 248-250,253-255
+  s_2e0bbd1c8e0d16::t_0d4612dfd085f2 257-261
+  s_2e0bbd1c8e0d16::t_46de91e9f149bf 263-266
+  s_2e0bbd1c8e0d16::t_0ae8ad7b616022 268-270
+  s_2e0bbd1c8e0d16::t_fef9baf7603094 272-275
+  s_2e0bbd1c8e0d16::t_981bd1fc72769c 277-279,286-288
+  s_2e0bbd1c8e0d16::t_7e5785772199cb 319-324
+  s_2e0bbd1c8e0d16::t_db0c894144d65b 326
+  s_2e0bbd1c8e0d16::t_b212a4f60c1a71 328-330,345-347
+  s_2e0bbd1c8e0d16::t_1372e60c69a6b1 349-351,355-357
+  s_2e0bbd1c8e0d16::t_c41145a52b43f0 359-361
+  s_2e0bbd1c8e0d16::t_ed6eb06e2b961b 363-365,401-403
+  s_2e0bbd1c8e0d16::t_ea52fa9228746b 405-408
+  s_2e0bbd1c8e0d16::t_79546f43612320 410-412
+  s_2e0bbd1c8e0d16::t_ce317895cc2d47 414-415
+  s_2e0bbd1c8e0d16::t_a7a99c69537f96 417-422
+  s_2e0bbd1c8e0d16::t_a44f1934985582 424-425
+  s_2e0bbd1c8e0d16::t_6309d018c38939 427-429,433-435
+  s_2e0bbd1c8e0d16::t_42ff8ae3b6c162 437-438
+  s_2e0bbd1c8e0d16::t_763b23ad6f2910 440-445
+  s_2e0bbd1c8e0d16::t_2ce9b1e615218f 447-448
+  s_2e0bbd1c8e0d16::t_22ccf3822d5549 450-451
+  s_2e0bbd1c8e0d16::t_8e607e0099af54 453-454
+  s_2e0bbd1c8e0d16::t_b96b8d37cd497d 456-457
+  s_2e0bbd1c8e0d16::t_f55ad7b7c99613 459-461,472-474
+  s_2e0bbd1c8e0d16::t_b0b772365048d9 476-478
+  s_2e0bbd1c8e0d16::t_0a91adf28936f3 480-482,486-488
+  s_2e0bbd1c8e0d16::t_2e7dd79786e868 490-492,505-507
+  s_2e0bbd1c8e0d16::t_4ec011b76cbe74 509-511
+  s_2e0bbd1c8e0d16::t_786144327b1d34 513
+  s_2e0bbd1c8e0d16::t_7e47f30afbdca1 515-517,553-555
+  s_2e0bbd1c8e0d16::t_767a5da4d8acfa 557-559,573-575
+  s_2e0bbd1c8e0d16::t_483ddb539eade7 577-582
+  s_2e0bbd1c8e0d16::t_6b7acb3ec148a5 584-586,588-590
+  s_2e0bbd1c8e0d16::t_01b9e1bf3a6f8e 592-595
+  s_2e0bbd1c8e0d16::t_b9c38677a0ea54 597-599,606-608
+  s_2e0bbd1c8e0d16::t_d7efbedb581ace 610-611
+  s_2e0bbd1c8e0d16::t_4546d680f8d216 613-615,639-641
+  s_2e0bbd1c8e0d16::t_4da0de6ec5ccd0 643-645,722-724
+  s_2e0bbd1c8e0d16::t_ca56c83a7bfbef 726-728,731-733
+  s_2e0bbd1c8e0d16::t_a5db0a748eed23 735-737,747-749
+  s_2e0bbd1c8e0d16::t_cc036b03f585cb 751-753
+  s_2e0bbd1c8e0d16::t_2109849cf44550 755-757
+.env.example
+  h_b23a6a8439c0dd 1-19,21-95
+.gitignore
+  s_2e0bbd1c8e0d16::t_400ae246a33852 78-81 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4e2228cae815f2377a7efd","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[78,81]}]}]}
+  s_2e0bbd1c8e0d16::t_b7a891c741df5c 75-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "b33c70f5774b47f62e960f2b2ef13ceec6a3c1fd",
+  "prompts": {},
+  "humans": {
+    "h_b23a6a8439c0dd": {
+      "author": "unknown"
+    }
+  },
+  "sessions": {
+    "s_2e0bbd1c8e0d16": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a4e1c9bcae815f2377a7ec5",
+        "model": "gpt-5.5__max"
+      },
+      "human_author": "ElseifJie <ElseifJie@users.noreply.github.com>"
+    }
+  },
+  "attestation_metadata": {
+    ".gitignore": [
+      {
+        "hash": "s_2e0bbd1c8e0d16::t_400ae246a33852",
+        "line_ranges": [
+          {
+            "Range": [
+              78,
+              81
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4e2228cae815f2377a7efd",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  78,
+                  81
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "README.md": [
+      {
+        "hash": "s_2e0bbd1c8e0d16::t_1983743f7b42da",
+        "line_ranges": [
+          {
+            "Single": 112
+          },
+          {
+            "Single": 139
+          },
+          {
+            "Single": 142
+          },
+          {
+            "Single": 148
+          },
+          {
+            "Single": 150
+          },
+          {
+            "Single": 162
+          },
+          {
+            "Single": 168
+          },
+          {
+            "Single": 172
+          },
+          {
+            "Single": 176
+          },
+          {
+            "Single": 190
+          },
+          {
+            "Single": 212
+          },
+          {
+            "Single": 223
+          },
+          {
+            "Single": 233
+          },
+          {
+            "Single": 243
+          },
+          {
+            "Single": 247
+          },
+          {
+            "Single": 256
+          },
+          {
+            "Single": 262
+          },
+          {
+            "Single": 267
+          },
+          {
+            "Single": 271
+          },
+          {
+            "Single": 276
+          },
+          {
+            "Range": [
+              289,
+              318
+            ]
+          },
+          {
+            "Single": 325
+          },
+          {
+            "Single": 327
+          },
+          {
+            "Single": 348
+          },
+          {
+            "Single": 358
+          },
+          {
+            "Single": 362
+          },
+          {
+            "Single": 404
+          },
+          {
+            "Single": 409
+          },
+          {
+            "Single": 413
+          },
+          {
+            "Single": 416
+          },
+          {
+            "Single": 423
+          },
+          {
+            "Single": 426
+          },
+          {
+            "Single": 436
+          },
+          {
+            "Single": 439
+          },
+          {
+            "Single": 446
+          },
+          {
+            "Single": 449
+          },
+          {
+            "Single": 452
+          },
+          {
+            "Single": 455
+          },
+          {
+            "Single": 458
+          },
+          {
+            "Single": 475
+          },
+          {
+            "Single": 479
+          },
+          {
+            "Single": 489
+          },
+          {
+            "Single": 508
+          },
+          {
+            "Single": 512
+          },
+          {
+            "Single": 514
+          },
+          {
+            "Single": 556
+          },
+          {
+            "Single": 576
+          },
+          {
+            "Single": 583
+          },
+          {
+            "Single": 591
+          },
+          {
+            "Single": 596
+          },
+          {
+            "Single": 609
+          },
+          {
+            "Single": 612
+          },
+          {
+            "Single": 642
+          },
+          {
+            "Single": 725
+          },
+          {
+            "Single": 734
+          },
+          {
+            "Single": 750
+          },
+          {
+            "Single": 754
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4e22f6cae815f2377a7f5a",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 112
+              },
+              {
+                "Single": 139
+              },
+              {
+                "Single": 142
+              },
+              {
+                "Single": 148
+              },
+              {
+                "Single": 150
+              },
+              {
+                "Single": 162
+              },
+              {
+                "Single": 168
+              },
+              {
+                "Single": 172
+              },
+              {
+                "Single": 176
+              },
+              {
+                "Single": 190
+              },
+              {
+                "Single": 212
+              },
+              {
+                "Single": 223
+              },
+              {
+                "Single": 233
+              },
+              {
+                "Single": 243
+              },
+              {
+                "Single": 247
+              },
+              {
+                "Single": 256
+              },
+              {
+                "Single": 262
+              },
+              {
+                "Single": 267
+              },
+              {
+                "Single": 271
+              },
+              {
+                "Single": 276
+              },
+              {
+                "Range": [
+                  289,
+                  318
+                ]
+              },
+              {
+                "Single": 325
+              },
+              {
+                "Single": 327
+              },
+              {
+                "Single": 348
+              },
+              {
+                "Single": 358
+              },
+              {
+                "Single": 362
+              },
+              {
+                "Single": 404
+              },
+              {
+                "Single": 409
+              },
+              {
+                "Single": 413
+              },
+              {
+                "Single": 416
+              },
+              {
+                "Single": 423
+              },
+              {
+                "Single": 426
+              },
+              {
+                "Single": 436
+              },
+              {
+                "Single": 439
+              },
+              {
+                "Single": 446
+              },
+              {
+                "Single": 449
+              },
+              {
+                "Single": 452
+              },
+              {
+                "Single": 455
+              },
+              {
+                "Single": 458
+              },
+              {
+                "Single": 475
+              },
+              {
+                "Single": 479
+              },
+              {
+                "Single": 489
+              },
+              {
+                "Single": 508
+              },
+              {
+                "Single": 512
+              },
+              {
+                "Single": 514
+              },
+              {
+                "Single": 556
+              },
+              {
+                "Single": 576
+              },
+              {
+                "Single": 583
+              },
+              {
+                "Single": 591
+              },
+              {
+                "Single": 596
+              },
+              {
+                "Single": 609
+              },
+              {
+                "Single": 612
+              },
+              {
+                "Single": 642
+              },
+              {
+                "Single": 725
+              },
+              {
+                "Single": 734
+              },
+              {
+                "Single": 750
+              },
+              {
+                "Single": 754
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_2e0bbd1c8e0d16": {
+      "tool": "trae",
+      "conversation_id": "6a4e1c9bcae815f2377a7ec5",
+      "session_id": "6a4e1c9bcae815f2377a7ec5",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_2e0bbd1c8e0d16::t_1983743f7b42da": {
+      "tool": "trae",
+      "conversation_id": "6a4e1c9bcae815f2377a7ec5",
+      "session_id": "6a4e1c9bcae815f2377a7ec5",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_2e0bbd1c8e0d16::t_400ae246a33852": {
+      "tool": "trae",
+      "conversation_id": "6a4e1c9bcae815f2377a7ec5",
+      "session_id": "6a4e1c9bcae815f2377a7ec5",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
