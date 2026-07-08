@@ -1,0 +1,29 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+
+# Database
+SQLAlchemy==2.0.36
+alembic==1.14.0
+
+# Async / background tasks
+celery[redis]==5.4.0
+redis==5.2.1
+
+# Volcano Engine SDKs
+volcengine-python-sdk[ark]==5.0.37
+tos==2.9.0
+
+# Video transcoding dependency is ffmpeg (system binary)
+# Utilities
+python-dotenv==1.0.1
+httpx==0.28.1
+PyYAML==6.0.2
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.2
+anyio==4.7.0

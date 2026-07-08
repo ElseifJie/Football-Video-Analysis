@@ -1,0 +1,199 @@
+{
+  "version": "football-events-1.0",
+  "description": "足球视频事件目录。P0 事件零漏判为业务目标，按 Recall 验收。",
+  "events": [
+    {
+      "code": "SHOT",
+      "name_zh": "射门",
+      "priority": "P0",
+      "definition": "球员以直接攻破对方球门为意图的击球动作，包括运动战中的头球、抽射、推射、挑射，首次攻门被挡或扑出后的禁区内近距离补射，以及定位球或角球直接瞄准球门的攻门。",
+      "exclusions": "排除传中、直塞、防守方解围、无攻门意图的停球或传球失误、乌龙球触球。意图传球或传中但意外入网时优先保留 PASS/CROSS；若被判有效进球，按业务口径追加 SHOT 和 GOAL。",
+      "required_attributes": {"outcome": ["GOAL", "SAVED", "BLOCKED", "OFF_TARGET", "WOODWORK", "UNKNOWN"]}
+    },
+    {
+      "code": "PENALTY",
+      "name_zh": "点球",
+      "priority": "P0",
+      "definition": "防守方在本方禁区内犯下可判直接任意球的犯规后执行的 12 码定点罚球，包括常规时间、加时赛和点球大战。主罚球员实际触球时为关键时刻。",
+      "exclusions": "VAR 取消或只判罚但未执行的不计；禁区内间接任意球归 FREE_KICK。",
+      "required_attributes": {"phase": ["REGULATION", "EXTRA_TIME", "SHOOTOUT"], "outcome": ["GOAL", "SAVED", "BLOCKED", "OFF_TARGET", "WOODWORK", "UNKNOWN"]}
+    },
+    {
+      "code": "CORNER",
+      "name_zh": "角球",
+      "priority": "P0",
+      "definition": "防守方最后触球导致球整体出底线后，进攻方在角旗区主罚；主罚球员实际触球开球时为关键时刻。",
+      "exclusions": "进攻方最后触球出底线后执行的是 GOAL_KICK。",
+      "required_attributes": {}
+    },
+    {
+      "code": "FREE_KICK",
+      "name_zh": "任意球",
+      "priority": "P0",
+      "definition": "因犯规或违例判罚的定位球，包括全部禁区外直接/间接任意球以及禁区内间接任意球；主罚球员实际触球时为关键时刻。",
+      "exclusions": "排除点球、角球、球门球、界外球和中圈开球；禁区内直接任意球归 PENALTY。",
+      "required_attributes": {}
+    },
+    {
+      "code": "SAVE",
+      "name_zh": "扑救",
+      "priority": "P0",
+      "definition": "守门员针对有进球威胁的来球作出的主动阻止动作，包括抱住、托出、击出有效射门，以及拦截轨迹直接朝向球门、若不阻挡可能直接进门的威胁传中或吊射。",
+      "exclusions": "排除无压力接队友回传或无威胁横穿球、开球门球、手抛球发动进攻、球已经进门后的捞球。",
+      "required_attributes": {}
+    },
+    {
+      "code": "GOAL",
+      "name_zh": "进球",
+      "priority": "P0",
+      "definition": "足球整体完全越过球门线且裁判最终判定有效，包括乌龙球；VAR 确认有效时仍以实际攻门时间为关键时刻，并在描述中注明 VAR。",
+      "exclusions": "越位或犯规在先造成的无效进球不计；射中边网或球未整体过线不计。",
+      "required_attributes": {"var_status": ["NOT_INVOLVED", "CONFIRMED", "OVERTURNED"]}
+    },
+    {
+      "code": "PASS",
+      "name_zh": "传球",
+      "priority": "P1",
+      "definition": "球员有意识将球传给本方队友。成功指队友稳定控球，失败指被截断或出界。",
+      "exclusions": "排除传中、无目标解围和射门；CROSS 不重复计入 PASS。",
+      "required_attributes": {"distance": ["SHORT", "MEDIUM", "LONG", "UNKNOWN"], "direction": ["FORWARD", "LATERAL", "BACKWARD", "UNKNOWN"], "outcome": ["SUCCESS", "FAILURE", "UNKNOWN"]}
+    },
+    {
+      "code": "CROSS",
+      "name_zh": "传中",
+      "priority": "P1",
+      "definition": "球员在进攻三区边路区域向禁区内送出、目标为接应队友的传球，通常是高球或半高球弧线球。",
+      "exclusions": "禁区前沿向禁区内的地面直塞记 PASS/FORWARD；边路直接攻门记 SHOT；不重复计入 PASS。",
+      "required_attributes": {}
+    },
+    {
+      "code": "ASSIST",
+      "name_zh": "助攻",
+      "priority": "P1",
+      "definition": "有效进球前向进球球员送出的最后一次直接有效传球。防守球员轻微变线但仍到达进球者、盘带后分球并由队友直接得分可以记助攻。必须关联对应 GOAL。",
+      "exclusions": "点球/任意球/角球直接破门、进球者连续过人后自行得分、防守方重大失误送礼、乌龙球均不记助攻；无有效进球时禁止记录。",
+      "required_attributes": {}
+    },
+    {
+      "code": "DRIBBLE",
+      "name_zh": "盘带",
+      "priority": "P1",
+      "definition": "球员控球并主动推进、尝试摆脱至少一名防守球员。成功指摆脱后持续控球 ≥3 秒或完成传球/射门；失败指摆脱过程中被断球或破坏。",
+      "exclusions": "排除无摆脱动作的慢速带球和带一步即出球的简单调整。",
+      "required_attributes": {"outcome": ["SUCCESS", "FAILURE", "UNKNOWN"]}
+    },
+    {
+      "code": "TACKLE",
+      "name_zh": "抢断/铲球",
+      "priority": "P1",
+      "definition": "防守球员针对持球或盘带球员主动争抢，包括站立上抢和滑铲；无论是否碰到球、是否犯规均记录。抢球犯规时同时关联 FOUL。",
+      "exclusions": "空中或传球线路中的截断归 INTERCEPTION；无明确争抢对象的大脚破坏归 CLEARANCE。",
+      "required_attributes": {"outcome": ["WON", "LOST", "FOUL", "UNKNOWN"]}
+    },
+    {
+      "code": "INTERCEPTION",
+      "name_zh": "拦截",
+      "priority": "P1",
+      "definition": "防守球员预判传球路线，在传球飞行过程中直接将球截断。",
+      "exclusions": "对方已接球后再上抢归 TACKLE。",
+      "required_attributes": {}
+    },
+    {
+      "code": "CLEARANCE",
+      "name_zh": "解围",
+      "priority": "P1",
+      "definition": "防守球员在本方禁区或危险区域，为解除即时威胁将球大力踢向远离本方球门方向，且无明确传球队友或保留控球意图。",
+      "exclusions": "无压力下有意识传给队友归 PASS；直接挡出射门归 BLOCK。",
+      "required_attributes": {}
+    },
+    {
+      "code": "BLOCK",
+      "name_zh": "封堵射门",
+      "priority": "P1",
+      "definition": "非守门员防守球员在对方完成射门摆腿、球射向球门的过程中，主动用躯干、腿或头阻挡球路。",
+      "exclusions": "对方尚未出球时伸脚阻挡带球或传球不计 BLOCK。",
+      "required_attributes": {}
+    },
+    {
+      "code": "FOUL",
+      "name_zh": "犯规",
+      "priority": "P1",
+      "definition": "仅记录被裁判鸣哨判罚的违规动作，包括绊人、拉人、推人、故意手球、冲撞门将等。出牌时关联对应卡牌事件。",
+      "exclusions": "未判罚的正常对抗不计；越位、门将回传违例等不属于犯规，只在对应定位球描述中注明原因。",
+      "required_attributes": {}
+    },
+    {
+      "code": "YELLOW_CARD",
+      "name_zh": "黄牌",
+      "priority": "P1",
+      "definition": "裁判正式向场上球员、替补球员或球队官员出示黄牌。两黄变一红时先记录第二张黄牌，再记录红牌，并建立二者关联。",
+      "exclusions": "裁判只掏牌未正式出示、仅口头警告不计。",
+      "required_attributes": {"recipient_type": ["PLAYER", "SUBSTITUTE", "OFFICIAL"], "reason": ["string"]}
+    },
+    {
+      "code": "RED_CARD",
+      "name_zh": "红牌",
+      "priority": "P1",
+      "definition": "裁判正式出示红牌。非犯规原因出牌可以单独记录，无需关联 FOUL；两黄变一红时注明原因并关联第二张黄牌。",
+      "exclusions": "裁判只掏牌未正式出示不计。",
+      "required_attributes": {"recipient_type": ["PLAYER", "SUBSTITUTE", "OFFICIAL"], "reason": ["SECOND_YELLOW", "string"]}
+    },
+    {
+      "code": "OWN_GOAL",
+      "name_zh": "乌龙球",
+      "priority": "P1",
+      "definition": "防守球员主动触球，如解围、停球或传球失误，直接导致球进入本方球门；同时关联 GOAL，得分归对方。",
+      "exclusions": "进攻方射门被防守球员被动折射且原轨迹在门框范围内时，按进攻方射门得分，不记乌龙。",
+      "required_attributes": {}
+    },
+    {
+      "code": "SUBSTITUTION",
+      "name_zh": "换人",
+      "priority": "P1",
+      "definition": "第四官员举牌后，替补球员完成边线入场且被替换球员离场时记录完成。",
+      "exclusions": "仅举牌、尚未完成入场流程的准备阶段不计。",
+      "required_attributes": {"completed": ["true"]}
+    },
+    {
+      "code": "KICKOFF",
+      "name_zh": "开球",
+      "priority": "P1",
+      "definition": "中圈开球，包括上下半场、加时赛开场和进球后的重新开球；实际触球时为关键时刻。",
+      "exclusions": "禁止漏记进球后的中圈开球。",
+      "required_attributes": {}
+    },
+    {
+      "code": "HALF_TIME",
+      "name_zh": "半场结束",
+      "priority": "P1",
+      "definition": "裁判鸣长哨示意半场或加时赛半场结束时记录。",
+      "exclusions": "普通暂停、犯规哨不计。",
+      "required_attributes": {}
+    },
+    {
+      "code": "FULL_TIME",
+      "name_zh": "全场结束",
+      "priority": "P1",
+      "definition": "裁判鸣长哨示意全场比赛（含加时赛）结束时记录；点球大战结束后再次记录。",
+      "exclusions": "半场结束只记 HALF_TIME。",
+      "required_attributes": {}
+    },
+    {
+      "code": "GOAL_KICK",
+      "name_zh": "球门球",
+      "priority": "P1",
+      "definition": "进攻方最后触球出底线后，防守方在本方球门区内实际触球主罚。",
+      "exclusions": "防守方最后触球出底线归 CORNER。",
+      "required_attributes": {}
+    },
+    {
+      "code": "THROW_IN",
+      "name_zh": "界外球",
+      "priority": "P1",
+      "definition": "球员在边线外双手将球从头后经头顶掷入场内；违例重发时以有效掷入为准。",
+      "exclusions": "只准备掷球、未有效入场不计。",
+      "required_attributes": {}
+    }
+  ],
+  "relation_types": ["ASSISTS", "OWN_GOAL_FOR", "FOUL_CARD", "TACKLE_FOUL", "SECOND_YELLOW_RED", "SHOT_SAVE", "FOLLOWED_BY_SAVE"]
+}

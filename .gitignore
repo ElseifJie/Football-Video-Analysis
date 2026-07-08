@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+*.log
+*.tsbuildinfo
+.tsbuild/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vite/
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+env.sh
+
+# Data & runtime artifacts
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+/data/
+/data/app.db
+/exports/
+/transcode_tmp/
+backend/app/data/raw_responses/
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+
+# Docker
+*.pid
+
+# Local dev runtime (manage.sh)
+.run/
+
+# Redis dump
+dump.rdb
+
+# Analysis output
+output/
+
+# Trae / LAS agent artifacts
+.las_venv/
+.trae/
+
+# Prompt scratch
+video_analysis_prompt.txt
+
+# Local planning documents
+/足球视频理解demo开发需求文档.md
+/足球视频理解Demo详细开发文档.md
