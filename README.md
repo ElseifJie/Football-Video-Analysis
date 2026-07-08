@@ -766,7 +766,7 @@ match_20260703_part_003.avi
 
 ## JSON 导出格式
 
-参见 [详细开发文档 §13](足球视频理解Demo详细开发文档.md)。导出包含：
+导出包含：
 - 任务元信息（模型、规则版本、提示词快照、时间戳）
 - 视频清单（序号、时长、状态）
 - 全量事件汇总（24 类事件，含 0 次事件）
@@ -780,30 +780,6 @@ match_20260703_part_003.avi
 - 幂等键防止重复创建任务
 - TOS 删除失败时记录告警日志而非静默吞掉，避免产生孤儿对象
 
-## 路线图
-
-- [ ] 支持更多视频格式（MOV、MKV）
-- [ ] 实时进度推送（WebSocket / SSE）
-- [ ] 多用户与权限管理
-- [ ] 事件可视化时间轴（前端）
-- [ ] 批量任务调度与优先级队列
-- [ ] Prometheus 指标导出
-
-## 贡献
-
-欢迎提交 Issue 和 Pull Request！请先阅读 [贡献指南](CONTRIBUTING.md) 了解开发流程与代码规范。
-
-- 报告 Bug：[Bug Report 模板](.github/ISSUE_TEMPLATE/bug_report.md)
-- 功能建议：[Feature Request 模板](.github/ISSUE_TEMPLATE/feature_request.md)
-- 安全问题：[安全策略](SECURITY.md)
-- 行为准则：[Code of Conduct](.github/CODE_OF_CONDUCT.md)
-
 ## 开源协议
 
 本项目基于 [MIT License](LICENSE) 开源。提交的贡献将在同一协议下发布。
-
-## 致谢
-
-- [火山引擎方舟 Ark](https://www.volcengine.com/product/ark) — 多模态大模型视频理解能力
-- [火山引擎 TOS](https://www.volcengine.com/product/tos) — 对象存储服务
-- [FastAPI](https://fastapi.tiangolo.com/) / [Celery](https://docs.celeryq.dev/) / [React](https://react.dev/) — 开源框架
